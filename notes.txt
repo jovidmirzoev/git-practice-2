@@ -1,0 +1,3 @@
+Urok 1: Osnovy GIt
+- Git eto VCS
+- Commit = snimok proekta
