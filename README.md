@@ -1,0 +1,1 @@
+Moi zametki po Git
